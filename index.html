@@ -75,6 +75,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   opacity:.5;animation:pulse 2.6s ease-out infinite}
 @keyframes pulse{0%{transform:scale(.7);opacity:.6}70%{transform:scale(1.7);opacity:0}100%{opacity:0}}
 .contact{font-size:.9rem;color:var(--ink-2);text-align:right;line-height:1.95}
+@media(max-width:620px){.contact{text-align:left;width:100%}
+  .masthead{gap:18px}}
 .contact a{color:var(--ink-2)}
 .contact a:hover{color:var(--accent)}
 .copybtn{background:none;border:0;padding:0;font:inherit;color:var(--ink-2);cursor:pointer;
@@ -121,9 +123,18 @@ details.job summary:hover .jt{color:var(--accent)}
   transition:transform .25s}
 details[open] .chev{transform:rotate(180deg)}
 .jbody{padding:0 0 24px}
-.jbody ul{margin:0;padding:0;list-style:none}
-.jbody li{position:relative;padding-left:19px;margin-bottom:9px;color:var(--ink-2);font-size:.945rem}
-.jbody li::before{content:"";position:absolute;left:0;top:.66em;width:7px;height:1px;background:var(--accent);opacity:.55}
+.jbody ul{margin:0;padding:0;list-style:none;display:grid;gap:3px}
+.jbody li{display:grid;grid-template-columns:82px 1fr;gap:4px 16px;align-items:baseline;
+  padding:9px 12px 9px 10px;margin:0;border-radius:9px;color:var(--ink-2);font-size:.945rem;
+  transition:background .16s}
+.jbody li:hover{background:var(--surface)}
+@media(max-width:560px){.jbody li{grid-template-columns:1fr}}
+.lb{font-family:"JetBrains Mono",monospace;font-size:.62rem;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--ink-3);padding-top:.28em;white-space:nowrap}
+.jbody li.r{background:var(--accent-soft)}
+.jbody li.r:hover{background:var(--accent-soft)}
+.jbody li.r .lb{color:var(--accent)}
+.jbody li.r{color:var(--ink-2)}
 .jbody li strong{color:var(--ink);font-weight:600}
 .hint{font-size:.78rem;color:var(--ink-3);margin:0 0 4px}
 
@@ -237,14 +248,14 @@ footer{margin-top:14px;padding:24px 0 60px;border-top:1px solid var(--line);font
             <span class="jo">Performance creative agency (US) &middot; Remote</span>
           </summary>
           <div class="jbody"><ul>
-            <li>Own creative strategy for a <strong>seven-brand DTC apparel portfolio</strong>, directing roughly <strong>$1.1M a year</strong> in Meta ad spend alongside dedicated media buyers.</li>
-            <li>Every account in the book runs profitably and the portfolio return has improved year on year. Full performance figures shared on request.</li>
-            <li>Built the brief system the studio runs on: hypothesis-led briefs with locked landing pages, one isolated test variable per ad set and per-owner execution notes, feeding designers, video editors and buyers.</li>
-            <li>Mined <strong>two years of historical ad performance</strong> on an account to isolate repeatable winning mechanics, then converted them into a structured iteration slate instead of one-off creative.</li>
-            <li>Led the account that <strong>improved its return while nearly doubling daily spend</strong>, the rarest combination in performance creative and the one most accounts trade away.</li>
-            <li>Designed the agency's <strong>monthly creative process</strong> end to end, from planning and briefing through production, launch, results and learnings. Approved by company ownership and piloted across three brands.</li>
-            <li>Run weekly performance reporting across the portfolio: creative diagnostics, format and copy analysis, competitor research and client-facing strategy reports.</li>
-            <li>Work directly with founders to source brand voice at origin, translating how owners actually speak into copy that survives contact with their audience.</li>
+            <li><span class="lb">Scope</span><span>Own creative strategy for a <strong>seven-brand DTC apparel portfolio</strong>, directing roughly <strong>$1.1M a year</strong> in Meta ad spend alongside dedicated media buyers.</span></li>
+            <li class="r"><span class="lb">Result</span><span>Every account in the book runs profitably and the portfolio return has improved year on year. Full performance figures shared on request.</span></li>
+            <li class="r"><span class="lb">Result</span><span>Led the account that <strong>improved its return while nearly doubling daily spend</strong>, the rarest combination in performance creative and the one most accounts trade away.</span></li>
+            <li><span class="lb">System</span><span>Built the brief system the studio runs on: hypothesis-led briefs with locked landing pages, one isolated test variable per ad set and per-owner execution notes, feeding designers, video editors and buyers.</span></li>
+            <li><span class="lb">System</span><span>Designed the agency’s <strong>monthly creative process</strong> end to end, from planning and briefing through production, launch, results and learnings. Approved by company ownership and piloted across three brands.</span></li>
+            <li><span class="lb">Method</span><span>Mined <strong>two years of historical ad performance</strong> on an account to isolate repeatable winning mechanics, then converted them into a structured iteration slate instead of one-off creative.</span></li>
+            <li><span class="lb">Method</span><span>Work directly with founders to source brand voice at origin, translating how owners actually speak into copy that survives contact with their audience.</span></li>
+            <li><span class="lb">Reporting</span><span>Run weekly performance reporting across the portfolio: creative diagnostics, format and copy analysis, competitor research and client-facing strategy reports.</span></li>
           </ul></div>
         </details>
 
@@ -255,10 +266,10 @@ footer{margin-top:14px;padding:24px 0 60px;border-top:1px solid var(--line);font
             <span class="jo">Upskill Digital</span>
           </summary>
           <div class="jbody"><ul>
-            <li>Led creative direction across social, campaign and action-oriented product work, aligned to the organisation's mission.</li>
-            <li>Partnered with the Director of Brand to evolve global visual identity, voice and tone, lifting brand recognition and resonance.</li>
-            <li>Directed a distributed network of creative professionals on global initiatives.</li>
-            <li>Established a culture of measurement and refinement, introducing objective-defined creative testing.</li>
+            <li><span class="lb">Scope</span><span>Led creative direction across social, campaign and action-oriented product work, aligned to the organisation’s mission.</span></li>
+            <li><span class="lb">Brand</span><span>Partnered with the Director of Brand to evolve global visual identity, voice and tone, lifting brand recognition and resonance.</span></li>
+            <li><span class="lb">Team</span><span>Directed a distributed network of creative professionals on global initiatives.</span></li>
+            <li><span class="lb">System</span><span>Established a culture of measurement and refinement, introducing objective-defined creative testing.</span></li>
           </ul></div>
         </details>
 
@@ -269,10 +280,10 @@ footer{margin-top:14px;padding:24px 0 60px;border-top:1px solid var(--line);font
             <span class="jo">Kargo (StitcherAds)</span>
           </summary>
           <div class="jbody"><ul>
-            <li>Led EMEA creative, driving visual and creative development for brands including <strong>Made.com, Ubisoft and John Lewis</strong>.</li>
-            <li>Developed ad campaigns that delivered a <strong>30% increase in revenue</strong>.</li>
-            <li>Defined creative direction for campaigns with the Communications department, keeping output aligned to brand goals.</li>
-            <li>Managed a design team to a <strong>90% on-time completion rate</strong> with a culture of constructive critique.</li>
+            <li><span class="lb">Scope</span><span>Led EMEA creative, driving visual and creative development for brands including <strong>Made.com, Ubisoft and John Lewis</strong>.</span></li>
+            <li class="r"><span class="lb">Result</span><span>Developed ad campaigns that delivered a <strong>30% increase in revenue</strong>.</span></li>
+            <li class="r"><span class="lb">Result</span><span>Managed a design team to a <strong>90% on-time completion rate</strong> with a culture of constructive critique.</span></li>
+            <li><span class="lb">Brand</span><span>Defined creative direction for campaigns with the Communications department, keeping output aligned to brand goals.</span></li>
           </ul></div>
         </details>
 
@@ -283,10 +294,10 @@ footer{margin-top:14px;padding:24px 0 60px;border-top:1px solid var(--line);font
             <span class="jo">Dexgreen</span>
           </summary>
           <div class="jbody"><ul>
-            <li>Oversaw a broad portfolio spanning print, web, video, 3D and physical displays.</li>
-            <li>Directed front-end development of customer-facing eLearning applications, optimising engagement and retention.</li>
-            <li>Translated designs into responsive interfaces in HTML, CSS and JavaScript.</li>
-            <li>Authored technical documentation that measurably reduced support enquiries.</li>
+            <li><span class="lb">Scope</span><span>Oversaw a broad portfolio spanning print, web, video, 3D and physical displays.</span></li>
+            <li><span class="lb">Build</span><span>Directed front-end development of customer-facing eLearning applications, optimising engagement and retention.</span></li>
+            <li><span class="lb">Build</span><span>Translated designs into responsive interfaces in HTML, CSS and JavaScript.</span></li>
+            <li class="r"><span class="lb">Result</span><span>Authored technical documentation that measurably reduced support enquiries.</span></li>
           </ul></div>
         </details>
 
@@ -297,10 +308,10 @@ footer{margin-top:14px;padding:24px 0 60px;border-top:1px solid var(--line);font
             <span class="jo">Independent &middot; Freelance</span>
           </summary>
           <div class="jbody"><ul>
-            <li>Led remote creative teams to build and evolve visual brands, driving both performance and team development.</li>
-            <li>Established consistent visual identity and tone across cross-functional projects.</li>
-            <li>Managed budgets, set creative direction and recruited to build a working brand studio.</li>
-            <li>Currently building <strong>Tabor Quest</strong>, an independent apparel brand and community platform on a fully custom stack.</li>
+            <li><span class="lb">Team</span><span>Led remote creative teams to build and evolve visual brands, driving both performance and team development.</span></li>
+            <li><span class="lb">Brand</span><span>Established consistent visual identity and tone across cross-functional projects.</span></li>
+            <li><span class="lb">Scope</span><span>Managed budgets, set creative direction and recruited to build a working brand studio.</span></li>
+            <li><span class="lb">Build</span><span>Currently building <strong>Tabor Quest</strong>, an independent apparel brand and community platform on a fully custom stack.</span></li>
           </ul></div>
         </details>
       </section>
