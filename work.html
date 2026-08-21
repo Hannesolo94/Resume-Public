@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.className+=" js"</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selected Work — Johannes Roux</title>
+<meta name="description" content="Selected visual work by Johannes Roux — retail and ecommerce ad creative, campaign design, brand identity and web.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#15151A; --ink-2:#4E4E5A; --ink-3:#84848F;
+  --bg:#F5F4F1; --surface:#FFFFFF; --line:#E2E0DA; --line-2:#CFCCC4;
+  --accent:#1F3BC4; --accent-soft:#E7EAFA; --r:14px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --ink:#EDEDF1; --ink-2:#A2A2B0; --ink-3:#6C6C7C;
+  --bg:#0C0C0F; --surface:#151519; --line:#26262E; --line-2:#34343E;
+  --accent:#8098FF; --accent-soft:#191F3E;}}
+:root[data-theme="dark"]{--ink:#EDEDF1;--ink-2:#A2A2B0;--ink-3:#6C6C7C;--bg:#0C0C0F;--surface:#151519;--line:#26262E;--line-2:#34343E;--accent:#8098FF;--accent-soft:#191F3E}
+:root[data-theme="light"]{--ink:#15151A;--ink-2:#4E4E5A;--ink-3:#84848F;--bg:#F5F4F1;--surface:#FFFFFF;--line:#E2E0DA;--line-2:#CFCCC4;--accent:#1F3BC4;--accent-soft:#E7EAFA}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Inter Tight",system-ui,sans-serif;
+  font-size:16.5px;line-height:1.58;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Bricolage Grotesque",Georgia,serif;font-weight:800;line-height:1.04;margin:0;text-wrap:balance}
+a{color:var(--accent);text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
+
+#nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .25s}
+#nav.stuck{border-bottom-color:var(--line)}
+.navin{max-width:1080px;margin:0 auto;padding:11px clamp(20px,4vw,40px);display:flex;align-items:center;gap:8px}
+.navname{font-family:"Bricolage Grotesque",serif;font-weight:800;font-size:.98rem;letter-spacing:-.02em;margin-right:auto}
+.navlinks{display:none;gap:2px}
+@media(min-width:640px){.navlinks{display:flex}}
+.navlinks a{font-size:.83rem;font-weight:500;color:var(--ink-3);padding:6px 11px;border-radius:100px;transition:.18s}
+.navlinks a:hover{color:var(--ink);background:var(--accent-soft)}
+.navlinks a.on{color:var(--accent);background:var(--accent-soft)}
+.iconbtn{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;cursor:pointer;
+  background:transparent;border:1px solid var(--line);color:var(--ink-2);transition:.18s}
+.iconbtn:hover{color:var(--ink);border-color:var(--line-2);background:var(--surface)}
+.iconbtn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+.head{padding:clamp(40px,7vw,80px) 0 26px;border-bottom:2px solid var(--ink)}
+.head h1{font-size:clamp(2.3rem,6.4vw,4rem);letter-spacing:-.038em}
+.head p{color:var(--ink-2);max-width:60ch;margin:16px 0 0;font-size:clamp(1rem,1.9vw,1.14rem)}
+.back{display:inline-flex;align-items:center;gap:7px;font-size:.85rem;font-weight:500;color:var(--ink-3);margin-bottom:20px}
+.back:hover{color:var(--accent)}
+
+.piece{padding:clamp(38px,6vw,68px) 0;border-bottom:1px solid var(--line)}
+.ph{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;margin-bottom:20px}
+.ph h2{font-size:clamp(1.35rem,2.8vw,1.9rem);letter-spacing:-.025em}
+.tagline{font-family:"JetBrains Mono",monospace;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:100px}
+.piece p{color:var(--ink-2);max-width:66ch;margin:0 0 22px;font-size:.98rem}
+.shot{display:block;width:100%;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);
+  cursor:zoom-in;transition:border-color .2s,transform .3s}
+.shot:hover{border-color:var(--line-2)}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{font-size:.755rem;color:var(--ink-3);border:1px solid var(--line);border-radius:100px;padding:4px 10px}
+
+footer{padding:36px 0 60px;font-size:.85rem;color:var(--ink-3);display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
+
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:100;background:rgba(8,8,10,.94);display:none;place-items:center;padding:22px;
+  cursor:zoom-out;backdrop-filter:blur(6px)}
+#lb.on{display:grid}
+#lb img{max-width:100%;max-height:92vh;border-radius:8px;box-shadow:0 24px 70px rgba(0,0,0,.6)}
+#lbx{position:absolute;top:16px;right:18px;width:38px;height:38px;border-radius:10px;border:1px solid rgba(255,255,255,.24);
+  background:rgba(255,255,255,.07);color:#fff;cursor:pointer;font-size:1.1rem;line-height:1}
+
+.rv{}
+.js .rv{opacity:0;transform:translateY(14px)}
+.js .rv.in{opacity:1;transform:none;transition:opacity .6s cubic-bezier(.2,.7,.3,1),transform .6s cubic-bezier(.2,.7,.3,1)}
+
+@media print{
+  :root{--bg:#fff;--surface:#fff;--ink:#000;--ink-2:#2b2b2b;--ink-3:#585858;--line:#ccc}
+  #nav,#lb,.iconbtn{display:none!important}
+  .piece{break-inside:avoid}
+  .rv,.js .rv{opacity:1!important;transform:none!important}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}.rv,.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="navin">
+    <span class="navname">Johannes Roux</span>
+    <div class="navlinks">
+      <a href="index.html">CV</a>
+      <a href="work.html" class="on">Work</a>
+    </div>
+    <button class="iconbtn" id="theme" aria-label="Toggle colour theme" title="Toggle theme">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2M12 19.4v2M2.6 12h2M19.4 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg>
+    </button>
+  </div>
+</nav>
+
+<div class="wrap">
+  <header class="head">
+    <a class="back" href="index.html">&larr; Back to CV</a>
+    <h1>Selected Work</h1>
+    <p>Campaign, ad and identity work from before my current role. Click any image to view it full size. Current performance creative is covered separately and shared on request.</p>
+  </header>
+
+  <section class="piece rv">
+    <div class="ph"><h2>Retail &amp; ecommerce ad creative</h2><span class="tagline">Paid social</span></div>
+    <p>Product-led ad creative built for retail and beauty brands across paid social. Offer-led framing, price and promotion hierarchy, and a template system that let a large catalogue ship at volume without the design falling apart.</p>
+    <img class="shot" src="work/retail-ads.jpg" alt="Grid of retail and ecommerce paid social ads" loading="lazy">
+    <div class="meta"><span class="chip">Paid social</span><span class="chip">Ecommerce</span><span class="chip">Offer design</span><span class="chip">Template systems</span></div>
+  </section>
+
+  <section class="piece rv">
+    <div class="ph"><h2>Social campaigns in context</h2><span class="tagline">Ubisoft &amp; retail</span></div>
+    <p>Campaign creative shown in placement, including pre-order and launch work for Ubisoft Store UK. Designing to the feed rather than to the artboard, so the ad is judged the way a buyer actually sees it.</p>
+    <img class="shot" src="work/social-mockups.jpg" alt="Social ad campaigns shown in phone placements" loading="lazy">
+    <div class="meta"><span class="chip">Ubisoft</span><span class="chip">Launch campaigns</span><span class="chip">Placement design</span></div>
+  </section>
+
+  <section class="piece rv">
+    <div class="ph"><h2>Hustle Academy accelerator</h2><span class="tagline">Google</span></div>
+    <p>Campaign identity and collateral for a Google small-business accelerator programme, running across print, social and event. A single visual system stretched across formats and two languages while holding the programme's energy.</p>
+    <img class="shot" src="work/google-hustle.jpg" alt="Google Hustle Academy accelerator campaign materials" loading="lazy">
+    <div class="meta"><span class="chip">Google</span><span class="chip">Campaign identity</span><span class="chip">Multi-format</span></div>
+  </section>
+
+  <section class="piece rv">
+    <div class="ph"><h2>Flocksy</h2><span class="tagline">Rebrand</span></div>
+    <p>Full identity rebuild: logotype, colour system, character illustration and applied collateral. Taken from audit through to a documented system the in-house team could run without me.</p>
+    <img class="shot" src="work/flocksy.jpg" alt="Flocksy rebrand identity system" loading="lazy">
+    <div class="meta"><span class="chip">Brand identity</span><span class="chip">Illustration</span><span class="chip">Design system</span></div>
+  </section>
+
+  <section class="piece rv">
+    <div class="ph"><h2>Dimension Cubed</h2><span class="tagline">Identity &amp; campaign</span></div>
+    <p>Brand identity through to running social campaign creative for an Etsy storefront. Product photography, ad layouts and a marketplace-native call to action carried across the set.</p>
+    <img class="shot" src="work/dimension-cubed.jpg" alt="Dimension Cubed social campaign designs" loading="lazy">
+    <div class="meta"><span class="chip">Identity</span><span class="chip">Marketplace</span><span class="chip">Product photography</span></div>
+  </section>
+
+  <section class="piece rv">
+    <div class="ph"><h2>Web</h2><span class="tagline">Design &amp; build</span></div>
+    <p>Site design and front-end build for LandyLogic and Dexgreen, including an ecommerce integration for online parts sales. Designed and coded rather than handed over.</p>
+    <img class="shot" src="work/web-design.jpg" alt="Website designs for LandyLogic and Dexgreen" loading="lazy">
+    <div class="meta"><span class="chip">Web design</span><span class="chip">Front-end</span><span class="chip">Ecommerce</span></div>
+  </section>
+
+  <footer>
+    <span>Johannes Roux &middot; <a href="mailto:haasrx@gmail.com">haasrx@gmail.com</a> &middot; Cape Town, remote worldwide</span>
+    <span><a href="index.html">Back to CV</a></span>
+  </footer>
+</div>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Enlarged image">
+  <button id="lbx" aria-label="Close">&times;</button><img id="lbi" alt="">
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement, rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var saved=null; try{saved=localStorage.getItem('t')}catch(e){}
+  if(saved) root.setAttribute('data-theme',saved);
+  document.getElementById('theme').addEventListener('click',function(){
+    var cur=root.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
+    var next=cur==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next); try{localStorage.setItem('t',next)}catch(e){}
+  });
+  var nav=document.getElementById('nav');
+  addEventListener('scroll',function(){nav.classList.toggle('stuck',scrollY>60)},{passive:true});
+
+  var lb=document.getElementById('lb'), lbi=document.getElementById('lbi');
+  function close(){lb.classList.remove('on');document.body.style.overflow=''}
+  [].forEach.call(document.querySelectorAll('.shot'),function(im){
+    im.addEventListener('click',function(){lbi.src=im.src;lbi.alt=im.alt;lb.classList.add('on');document.body.style.overflow='hidden'});
+  });
+  lb.addEventListener('click',close);
+  addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+
+  var rvs=[].slice.call(document.querySelectorAll('.rv'));
+  if(rm||!('IntersectionObserver' in window)){rvs.forEach(function(e){e.classList.add('in')})}
+  else{
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},
+      {rootMargin:'0px 0px -8% 0px',threshold:.05});
+    rvs.forEach(function(e){io.observe(e)});
+    setTimeout(function(){rvs.forEach(function(e){e.classList.add('in')})},1200);
+  }
+})();
+</script>
+</body>
+</html>
