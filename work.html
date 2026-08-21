@@ -63,6 +63,17 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .chip{font-size:.755rem;color:var(--ink-3);border:1px solid var(--line);border-radius:100px;padding:4px 10px}
 
+.closing{margin:clamp(40px,6vw,64px) 0 8px;padding:clamp(26px,4vw,40px);background:var(--accent-soft);
+  border:1px solid var(--accent);border-radius:var(--r)}
+.closing h2{font-size:clamp(1.3rem,2.6vw,1.75rem);letter-spacing:-.025em;margin-bottom:14px}
+.closing p{color:var(--ink-2);max-width:62ch;margin:0 0 14px;font-size:.99rem}
+.closing p:last-of-type{margin-bottom:22px}
+.closing strong{color:var(--ink);font-weight:600}
+.cta{display:inline-flex;align-items:center;gap:9px;background:var(--accent);color:#fff;font-weight:600;
+  font-size:.93rem;padding:11px 20px;border-radius:100px;transition:transform .16s,opacity .16s}
+.cta:hover{transform:translateY(-1px);opacity:.92}
+:root[data-theme="dark"] .cta,:root:not([data-theme="light"]) .cta{color:#0C0C0F}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .cta{color:#fff}}
 footer{padding:36px 0 60px;font-size:.85rem;color:var(--ink-3);display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 
 /* lightbox */
@@ -106,7 +117,7 @@ footer{padding:36px 0 60px;font-size:.85rem;color:var(--ink-3);display:flex;flex
   <header class="head">
     <a class="back" href="index.html">&larr; Back to CV</a>
     <h1>Selected Work</h1>
-    <p>Campaign, ad and identity work from before my current role. Click any image to view it full size. Current performance creative is covered separately and shared on request.</p>
+    <p>Campaign, ad and identity work from earlier in my career. Click any image to view it full size.</p>
   </header>
 
   <section class="piece rv">
@@ -149,6 +160,13 @@ footer{padding:36px 0 60px;font-size:.85rem;color:var(--ink-3);display:flex;flex
     <p>Site design and front-end build for LandyLogic and Dexgreen, including an ecommerce integration for online parts sales. Designed and coded rather than handed over.</p>
     <img class="shot" src="work/web-design.jpg" alt="Website designs for LandyLogic and Dexgreen" loading="lazy">
     <div class="meta"><span class="chip">Web design</span><span class="chip">Front-end</span><span class="chip">Ecommerce</span></div>
+  </section>
+
+  <section class="closing rv">
+    <h2>The current work isn't here, on purpose</h2>
+    <p>The last two and a half years of performance creative sits under client confidentiality, so none of it goes on a public page. It is the strongest work I have done, and I walk through it properly on a call: the creative itself, the numbers behind each piece, and what the losing variants taught us that the winners could not.</p>
+    <p><strong>I would apply exactly the same discretion to your clients.</strong></p>
+    <a class="cta" href="mailto:haasrx@gmail.com?subject=Walkthrough%20of%20current%20work">Ask for the walkthrough &rarr;</a>
   </section>
 
   <footer>
