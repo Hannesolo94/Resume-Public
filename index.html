@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Johannes Roux — Creative Strategist &amp; Creative Director</title>
+<meta name="description" content="Johannes (Hannes) Roux — Creative Strategist and Creative Director. Performance creative for DTC ecommerce, brand strategy and creative leadership. Cape Town, remote worldwide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#16161A; --ink-2:#4A4A55; --ink-3:#7A7A88;
+  --bg:#F4F4F2; --surface:#FFFFFF; --line:#DFDFDA;
+  --accent:#2340D8; --accent-soft:#E6EAFC;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --ink:#ECECEF; --ink-2:#A9A9B6; --ink-3:#76768A;
+    --bg:#0E0E11; --surface:#16161B; --line:#2A2A33;
+    --accent:#7C93FF; --accent-soft:#1B2145;
+  }
+}
+:root[data-theme="dark"]{
+  --ink:#ECECEF; --ink-2:#A9A9B6; --ink-3:#76768A;
+  --bg:#0E0E11; --surface:#16161B; --line:#2A2A33;
+  --accent:#7C93FF; --accent-soft:#1B2145;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Inter Tight",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:16px; line-height:1.55; letter-spacing:-0.005em;
+}
+.wrap{max-width:1100px; margin:0 auto; padding:clamp(28px,5vw,72px) clamp(20px,4vw,40px)}
+h1,h2,h3{font-family:"Bricolage Grotesque",Georgia,serif; font-weight:800; line-height:1.05; margin:0; text-wrap:balance}
+a{color:var(--accent); text-decoration:none; border-bottom:1px solid transparent}
+a:hover{border-bottom-color:currentColor}
+a:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:2px}
+
+.masthead{display:flex; flex-wrap:wrap; gap:24px; align-items:flex-end; justify-content:space-between; padding-bottom:26px; border-bottom:2px solid var(--ink)}
+.name{font-size:clamp(2.4rem,7vw,4.4rem); letter-spacing:-0.035em}
+.role{font-family:"Inter Tight",sans-serif; font-weight:600; font-size:clamp(.95rem,2vw,1.1rem); color:var(--accent); letter-spacing:.02em; margin-top:10px}
+.avail{display:inline-flex; align-items:center; gap:8px; font-size:.8rem; font-weight:600; color:var(--ink-2); background:var(--accent-soft); border-radius:100px; padding:7px 14px; margin-top:14px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
+.contact{font-size:.9rem; color:var(--ink-2); text-align:right; line-height:1.9}
+.contact a{color:var(--ink-2)}
+.contact a:hover{color:var(--accent)}
+
+.cols{display:grid; grid-template-columns:1fr; gap:clamp(32px,4vw,56px); padding-top:clamp(28px,4vw,44px)}
+@media(min-width:900px){ .cols{grid-template-columns:minmax(0,1fr) 300px} }
+
+section{margin-bottom:clamp(30px,4vw,46px)}
+.eyebrow{font-family:"Inter Tight",sans-serif; font-size:.7rem; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-3); margin-bottom:14px}
+.lede{font-size:clamp(1.02rem,2.1vw,1.2rem); color:var(--ink-2); max-width:62ch; margin:0}
+.lede strong{color:var(--ink); font-weight:600}
+
+.metrics{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:12px; overflow:hidden; margin-top:26px}
+.metric{background:var(--surface); padding:18px 20px}
+.metric b{display:block; font-family:"Bricolage Grotesque",serif; font-size:1.75rem; font-weight:800; letter-spacing:-0.03em; font-variant-numeric:tabular-nums}
+.metric span{display:block; font-size:.78rem; color:var(--ink-3); margin-top:4px; line-height:1.35}
+
+.job{padding-top:24px; margin-top:24px; border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0; padding-top:0; margin-top:0}
+.job-head{display:flex; flex-wrap:wrap; gap:6px 16px; align-items:baseline; justify-content:space-between}
+.job h3{font-size:1.22rem; letter-spacing:-0.02em}
+.job .org{font-size:.95rem; color:var(--accent); font-weight:600; margin-top:3px}
+.when{font-size:.82rem; color:var(--ink-3); font-variant-numeric:tabular-nums; white-space:nowrap}
+.job ul{margin:12px 0 0; padding:0; list-style:none}
+.job li{position:relative; padding-left:18px; margin-bottom:8px; color:var(--ink-2); font-size:.94rem}
+.job li::before{content:""; position:absolute; left:0; top:.62em; width:6px; height:1px; background:var(--ink-3)}
+.job li strong{color:var(--ink); font-weight:600}
+
+.rail{font-size:.9rem}
+.card{background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:20px; margin-bottom:20px}
+.card h2{font-size:.7rem; font-family:"Inter Tight",sans-serif; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-3); margin-bottom:12px}
+.tags{display:flex; flex-wrap:wrap; gap:6px}
+.tag{font-size:.78rem; padding:4px 10px; border:1px solid var(--line); border-radius:100px; color:var(--ink-2)}
+.tag.key{border-color:var(--accent); color:var(--accent)}
+.rail ul{margin:0;padding:0;list-style:none}
+.rail li{margin-bottom:10px; color:var(--ink-2); line-height:1.45}
+.rail li:last-child{margin-bottom:0}
+.rail b{color:var(--ink); font-weight:600; display:block; font-size:.9rem}
+.rail small{color:var(--ink-3); font-size:.8rem}
+
+footer{margin-top:20px; padding-top:22px; border-top:1px solid var(--line); font-size:.8rem; color:var(--ink-3); display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between}
+
+@media print{
+  :root{--bg:#fff;--surface:#fff;--ink:#000;--ink-2:#333;--ink-3:#666;--line:#ccc;--accent:#2340D8;--accent-soft:#eef1fd}
+  body{font-size:10.5pt}
+  .wrap{padding:0; max-width:none}
+  .cols{grid-template-columns:1fr 250px; gap:28px}
+  .card,.metrics,.job{break-inside:avoid}
+  .avail{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <div>
+      <h1 class="name">Johannes Roux</h1>
+      <div class="role">Creative Strategist &middot; Creative Director &middot; Brand Strategy</div>
+      <div class="avail"><span class="dot"></span> Open to full-time, contract, consulting &amp; freelance</div>
+    </div>
+    <div class="contact">
+      <a href="mailto:haasrx@gmail.com">haasrx@gmail.com</a><br>
+      <a href="tel:+27676484857">+27 67 648 4857</a><br>
+      Cape Town &middot; Remote worldwide
+    </div>
+  </header>
+
+  <div class="cols">
+    <main>
+
+      <section>
+        <div class="eyebrow">Profile</div>
+        <p class="lede">Creative strategist and creative director with <strong>over a decade</strong> across brand, design and performance marketing. I work where <strong>brand voice meets paid media results</strong>, turning customer insight and performance data into creative that sells. Previously creative lead on work for <strong>Google, Ubisoft, John Lewis, BT UK, Santander, Made.com, Currys and JD Sports</strong>.</p>
+
+        <div class="metrics">
+          <div class="metric"><b>7</b><span>DTC brands under creative strategy</span></div>
+          <div class="metric"><b>$1.1M</b><span>annual Meta spend directed</span></div>
+          <div class="metric"><b>10+ yrs</b><span>brand &amp; creative leadership</span></div>
+          <div class="metric"><b>2</b><span>creative systems built and adopted</span></div>
+        </div>
+      </section>
+
+      <section>
+        <div class="eyebrow">Experience</div>
+
+        <article class="job">
+          <div class="job-head">
+            <div>
+              <h3>Creative Strategist</h3>
+              <div class="org">Performance creative agency (US) &middot; Remote</div>
+            </div>
+            <div class="when">2024 &ndash; Present</div>
+          </div>
+          <ul>
+            <li>Own creative strategy for a <strong>seven-brand DTC apparel portfolio</strong>, directing roughly <strong>$1.1M a year</strong> in Meta ad spend alongside dedicated media buyers.</li>
+            <li>Every account in the book runs profitably and the portfolio return has improved year on year. Full performance figures shared on request.</li>
+            <li>Built the brief system the studio runs on: hypothesis-led briefs with locked landing pages, one isolated test variable per ad set and per-owner execution notes, feeding designers, video editors and buyers.</li>
+            <li>Mined <strong>two years of historical ad performance</strong> on an account to isolate repeatable winning mechanics, then converted them into a structured iteration slate instead of one-off creative.</li>
+            <li>Led the account that <strong>improved its return while nearly doubling daily spend</strong>, the rarest combination in performance creative and the one most accounts trade away.</li>
+            <li>Designed the agency's <strong>monthly creative process</strong> end to end, from planning and briefing through production, launch, results and learnings. Approved by company ownership and piloted across three brands.</li>
+            <li>Run weekly performance reporting across the portfolio: creative diagnostics, format and copy analysis, competitor research and client-facing strategy reports.</li>
+            <li>Work directly with founders to source brand voice at origin, translating how owners actually speak into copy that survives contact with their audience.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <div>
+              <h3>Creative Leadership &amp; Visual Strategy</h3>
+              <div class="org">Upskill Digital</div>
+            </div>
+            <div class="when">2022 &ndash; 2023</div>
+          </div>
+          <ul>
+            <li>Led creative direction across social, campaign and action-oriented product work, aligned to the organisation's mission.</li>
+            <li>Partnered with the Director of Brand to evolve global visual identity, voice and tone, lifting brand recognition and resonance.</li>
+            <li>Directed a distributed network of creative professionals on global initiatives.</li>
+            <li>Established a culture of measurement and refinement, introducing objective-defined creative testing.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <div>
+              <h3>EMEA Creative Lead</h3>
+              <div class="org">Kargo (StitcherAds)</div>
+            </div>
+            <div class="when">2021 &ndash; 2022</div>
+          </div>
+          <ul>
+            <li>Led EMEA creative, driving visual and creative development for brands including <strong>Made.com, Ubisoft and John Lewis</strong>.</li>
+            <li>Developed ad campaigns that delivered a <strong>30% increase in revenue</strong>.</li>
+            <li>Defined creative direction for campaigns with the Communications department, keeping output aligned to brand goals.</li>
+            <li>Managed a design team to a <strong>90% on-time completion rate</strong> with a culture of constructive critique.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <div>
+              <h3>Visual Design &amp; Front-End Development Lead</h3>
+              <div class="org">Dexgreen</div>
+            </div>
+            <div class="when">2017 &ndash; 2021</div>
+          </div>
+          <ul>
+            <li>Oversaw a broad portfolio spanning print, web, video, 3D and physical displays.</li>
+            <li>Directed front-end development of customer-facing eLearning applications, optimising engagement and retention.</li>
+            <li>Translated designs into responsive interfaces in HTML, CSS and JavaScript.</li>
+            <li>Authored technical documentation that measurably reduced support enquiries.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <div>
+              <h3>Creative Director &amp; Brand Strategist</h3>
+              <div class="org">Independent &middot; Freelance</div>
+            </div>
+            <div class="when">2013 &ndash; Present</div>
+          </div>
+          <ul>
+            <li>Led remote creative teams to build and evolve visual brands, driving both performance and team development.</li>
+            <li>Established consistent visual identity and tone across cross-functional projects.</li>
+            <li>Managed budgets, set creative direction and recruited to build a working brand studio.</li>
+            <li>Currently building <strong>Tabor Quest</strong>, an independent apparel brand and community platform on a fully custom stack.</li>
+          </ul>
+        </article>
+      </section>
+    </main>
+
+    <aside class="rail">
+      <div class="card">
+        <h2>Core Strengths</h2>
+        <div class="tags">
+          <span class="tag key">Creative Strategy</span>
+          <span class="tag key">Performance Creative</span>
+          <span class="tag key">Brand Strategy</span>
+          <span class="tag key">Creative Direction</span>
+          <span class="tag">Art Direction</span>
+          <span class="tag">Copy &amp; Messaging</span>
+          <span class="tag">Meta Ads</span>
+          <span class="tag">Ecommerce / DTC</span>
+          <span class="tag">Creative Testing</span>
+          <span class="tag">Competitor Research</span>
+          <span class="tag">Client Management</span>
+          <span class="tag">Team Management</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Craft &amp; Tools</h2>
+        <div class="tags">
+          <span class="tag">Adobe Creative Suite</span>
+          <span class="tag">Figma</span>
+          <span class="tag">Blender</span>
+          <span class="tag">Motion Design</span>
+          <span class="tag">AI Tools &amp; Claude</span>
+          <span class="tag">HTML / CSS / JS</span>
+          <span class="tag">React</span>
+          <span class="tag">Vercel / AWS</span>
+          <span class="tag">UI &amp; UX</span>
+          <span class="tag">Fusion 360</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Education</h2>
+        <ul>
+          <li><b>BA, Graphic Design</b><small>Inscape Education Group, Cape Town &middot; 2014&ndash;2016</small></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Certifications</h2>
+        <ul>
+          <li><b>Responsive Web Development</b><small>freeCodeCamp &middot; 2023</small></li>
+          <li><b>Full Stack Web Development</b><small>Udemy &middot; 2023</small></li>
+          <li><b>Azure Fundamentals AZ-900</b><small>Microsoft</small></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Links</h2>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/hannes-roux-baa67191/">LinkedIn</a></li>
+          <li><a href="https://johannes-roux-portfolio.my.canva.site/">Full Portfolio</a></li>
+          <li><a href="https://www.behance.net/HANNESROUX">Behance</a></li>
+          <li><a href="mailto:haasrx@gmail.com">haasrx@gmail.com</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <footer>
+    <span>Johannes N Roux &middot; Cape Town, South Africa &middot; Available remote worldwide</span>
+    <span>Updated August 2026</span>
+  </footer>
+</div>
+</body>
+</html>
