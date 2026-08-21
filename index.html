@@ -2,102 +2,197 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.className+=" js"</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Johannes Roux — Creative Strategist &amp; Creative Director</title>
-<meta name="description" content="Johannes (Hannes) Roux — Creative Strategist and Creative Director. Performance creative for DTC ecommerce, brand strategy and creative leadership. Cape Town, remote worldwide.">
+<meta name="description" content="Johannes (Hannes) Roux — creative strategist and creative director. Performance creative for DTC ecommerce. Cape Town, remote worldwide.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#16161A; --ink-2:#4A4A55; --ink-3:#7A7A88;
-  --bg:#F4F4F2; --surface:#FFFFFF; --line:#DFDFDA;
-  --accent:#2340D8; --accent-soft:#E6EAFC;
+  --ink:#15151A; --ink-2:#4E4E5A; --ink-3:#84848F;
+  --bg:#F5F4F1; --surface:#FFFFFF; --line:#E2E0DA; --line-2:#CFCCC4;
+  --accent:#1F3BC4; --accent-soft:#E7EAFA;
+  --r:14px;
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
-    --ink:#ECECEF; --ink-2:#A9A9B6; --ink-3:#76768A;
-    --bg:#0E0E11; --surface:#16161B; --line:#2A2A33;
-    --accent:#7C93FF; --accent-soft:#1B2145;
+    --ink:#EDEDF1; --ink-2:#A2A2B0; --ink-3:#6C6C7C;
+    --bg:#0C0C0F; --surface:#151519; --line:#26262E; --line-2:#34343E;
+    --accent:#8098FF; --accent-soft:#191F3E;
   }
 }
 :root[data-theme="dark"]{
-  --ink:#ECECEF; --ink-2:#A9A9B6; --ink-3:#76768A;
-  --bg:#0E0E11; --surface:#16161B; --line:#2A2A33;
-  --accent:#7C93FF; --accent-soft:#1B2145;
+  --ink:#EDEDF1; --ink-2:#A2A2B0; --ink-3:#6C6C7C;
+  --bg:#0C0C0F; --surface:#151519; --line:#26262E; --line-2:#34343E;
+  --accent:#8098FF; --accent-soft:#191F3E;
+}
+:root[data-theme="light"]{
+  --ink:#15151A; --ink-2:#4E4E5A; --ink-3:#84848F;
+  --bg:#F5F4F1; --surface:#FFFFFF; --line:#E2E0DA; --line-2:#CFCCC4;
+  --accent:#1F3BC4; --accent-soft:#E7EAFA;
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{
-  margin:0; background:var(--bg); color:var(--ink);
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);
   font-family:"Inter Tight",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  font-size:16px; line-height:1.55; letter-spacing:-0.005em;
-}
-.wrap{max-width:1100px; margin:0 auto; padding:clamp(28px,5vw,72px) clamp(20px,4vw,40px)}
-h1,h2,h3{font-family:"Bricolage Grotesque",Georgia,serif; font-weight:800; line-height:1.05; margin:0; text-wrap:balance}
-a{color:var(--accent); text-decoration:none; border-bottom:1px solid transparent}
-a:hover{border-bottom-color:currentColor}
-a:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:2px}
+  font-size:16.5px;line-height:1.58;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Bricolage Grotesque",Georgia,serif;font-weight:800;line-height:1.04;margin:0;text-wrap:balance}
+a{color:var(--accent);text-decoration:none}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
 
-.masthead{display:flex; flex-wrap:wrap; gap:24px; align-items:flex-end; justify-content:space-between; padding-bottom:26px; border-bottom:2px solid var(--ink)}
-.name{font-size:clamp(2.4rem,7vw,4.4rem); letter-spacing:-0.035em}
-.role{font-family:"Inter Tight",sans-serif; font-weight:600; font-size:clamp(.95rem,2vw,1.1rem); color:var(--accent); letter-spacing:.02em; margin-top:10px}
-.avail{display:inline-flex; align-items:center; gap:8px; font-size:.8rem; font-weight:600; color:var(--ink-2); background:var(--accent-soft); border-radius:100px; padding:7px 14px; margin-top:14px}
-.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
-.contact{font-size:.9rem; color:var(--ink-2); text-align:right; line-height:1.9}
+/* ---------- sticky nav ---------- */
+#nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .25s,box-shadow .25s}
+#nav.stuck{border-bottom-color:var(--line)}
+.navin{max-width:1080px;margin:0 auto;padding:11px clamp(20px,4vw,40px);
+  display:flex;align-items:center;gap:8px}
+.navname{font-family:"Bricolage Grotesque",serif;font-weight:800;font-size:.98rem;letter-spacing:-.02em;
+  margin-right:auto;opacity:0;transform:translateY(4px);transition:opacity .3s,transform .3s}
+#nav.stuck .navname{opacity:1;transform:none}
+.navlinks{display:none;gap:2px}
+@media(min-width:780px){.navlinks{display:flex}}
+.navlinks a{font-size:.83rem;font-weight:500;color:var(--ink-3);padding:6px 11px;border-radius:100px;
+  transition:color .18s,background .18s}
+.navlinks a:hover{color:var(--ink);background:var(--accent-soft)}
+.navlinks a.on{color:var(--accent);background:var(--accent-soft)}
+.iconbtn{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;cursor:pointer;
+  background:transparent;border:1px solid var(--line);color:var(--ink-2);transition:all .18s}
+.iconbtn:hover{color:var(--ink);border-color:var(--line-2);background:var(--surface)}
+.iconbtn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- masthead ---------- */
+.masthead{padding:clamp(40px,7vw,84px) 0 30px;border-bottom:2px solid var(--ink);
+  display:flex;flex-wrap:wrap;gap:26px;align-items:flex-end;justify-content:space-between}
+.name{font-size:clamp(2.5rem,7.4vw,4.6rem);letter-spacing:-.038em}
+.role{font-weight:600;font-size:clamp(.95rem,1.9vw,1.1rem);color:var(--accent);margin-top:11px;letter-spacing:.01em}
+.avail{display:inline-flex;align-items:center;gap:9px;font-size:.79rem;font-weight:600;color:var(--ink-2);
+  background:var(--accent-soft);border-radius:100px;padding:7px 15px;margin-top:16px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none;position:relative}
+.dot::after{content:"";position:absolute;inset:-3px;border-radius:50%;border:1px solid var(--accent);
+  opacity:.5;animation:pulse 2.6s ease-out infinite}
+@keyframes pulse{0%{transform:scale(.7);opacity:.6}70%{transform:scale(1.7);opacity:0}100%{opacity:0}}
+.contact{font-size:.9rem;color:var(--ink-2);text-align:right;line-height:1.95}
 .contact a{color:var(--ink-2)}
 .contact a:hover{color:var(--accent)}
+.copybtn{background:none;border:0;padding:0;font:inherit;color:var(--ink-2);cursor:pointer;
+  border-bottom:1px dashed var(--line-2)}
+.copybtn:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.copybtn.done{color:var(--accent);border-bottom-color:transparent}
 
-.cols{display:grid; grid-template-columns:1fr; gap:clamp(32px,4vw,56px); padding-top:clamp(28px,4vw,44px)}
-@media(min-width:900px){ .cols{grid-template-columns:minmax(0,1fr) 300px} }
+/* ---------- layout ---------- */
+.cols{display:grid;grid-template-columns:1fr;gap:clamp(30px,4vw,52px);padding-top:clamp(30px,4vw,46px)}
+@media(min-width:940px){.cols{grid-template-columns:minmax(0,1fr) 292px;align-items:start}
+  .rail{position:sticky;top:80px}}
+section{margin-bottom:clamp(34px,4.5vw,54px);scroll-margin-top:80px}
+.eyebrow{font-size:.7rem;font-weight:600;letter-spacing:.17em;text-transform:uppercase;color:var(--ink-3);
+  margin-bottom:15px;display:flex;align-items:center;gap:11px}
+.eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
+.lede{font-size:clamp(1.02rem,2vw,1.18rem);color:var(--ink-2);max-width:64ch;margin:0}
+.lede+.lede{margin-top:17px}
+.lede strong{color:var(--ink);font-weight:600}
 
-section{margin-bottom:clamp(30px,4vw,46px)}
-.eyebrow{font-family:"Inter Tight",sans-serif; font-size:.7rem; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-3); margin-bottom:14px}
-.lede{font-size:clamp(1.02rem,2.1vw,1.2rem); color:var(--ink-2); max-width:62ch; margin:0}
-.lede strong{color:var(--ink); font-weight:600}
+/* ---------- metrics ---------- */
+.metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);
+  border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:28px}
+@media(min-width:660px){.metrics{grid-template-columns:repeat(4,1fr)}}
+.metric{background:var(--surface);padding:19px 20px;transition:background .2s}
+.metric:hover{background:var(--accent-soft)}
+.metric b{display:block;font-family:"Bricolage Grotesque",serif;font-size:clamp(1.5rem,3.2vw,1.85rem);
+  font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1.1}
+.metric b.sm{white-space:nowrap;font-size:clamp(1.05rem,2.1vw,1.25rem);letter-spacing:-.015em;line-height:1.25;padding-top:5px}
+.metric span{display:block;font-size:.765rem;color:var(--ink-3);margin-top:6px;line-height:1.4}
 
-.metrics{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:12px; overflow:hidden; margin-top:26px}
-.metric{background:var(--surface); padding:18px 20px}
-.metric b{display:block; font-family:"Bricolage Grotesque",serif; font-size:1.75rem; font-weight:800; letter-spacing:-0.03em; font-variant-numeric:tabular-nums}
-.metric span{display:block; font-size:.78rem; color:var(--ink-3); margin-top:4px; line-height:1.35}
+/* ---------- experience accordion ---------- */
+details.job{border-top:1px solid var(--line);padding:0}
+details.job:first-of-type{border-top:0}
+details.job summary{list-style:none;cursor:pointer;padding:22px 0;display:grid;
+  grid-template-columns:1fr auto;gap:4px 18px;align-items:baseline}
+details.job summary::-webkit-details-marker{display:none}
+.jt{font-family:"Bricolage Grotesque",serif;font-size:1.2rem;font-weight:800;letter-spacing:-.02em;
+  transition:color .18s}
+details.job summary:hover .jt{color:var(--accent)}
+.jo{grid-column:1;font-size:.92rem;color:var(--accent);font-weight:600;margin-top:2px}
+.jw{font-family:"JetBrains Mono",monospace;font-size:.78rem;color:var(--ink-3);white-space:nowrap;
+  grid-row:1;grid-column:2;display:flex;align-items:center;gap:10px}
+.chev{width:13px;height:13px;fill:none;stroke:var(--ink-3);stroke-width:2;stroke-linecap:round;
+  transition:transform .25s}
+details[open] .chev{transform:rotate(180deg)}
+.jbody{padding:0 0 24px}
+.jbody ul{margin:0;padding:0;list-style:none}
+.jbody li{position:relative;padding-left:19px;margin-bottom:9px;color:var(--ink-2);font-size:.945rem}
+.jbody li::before{content:"";position:absolute;left:0;top:.66em;width:7px;height:1px;background:var(--accent);opacity:.55}
+.jbody li strong{color:var(--ink);font-weight:600}
+.hint{font-size:.78rem;color:var(--ink-3);margin:0 0 4px}
 
-.job{padding-top:24px; margin-top:24px; border-top:1px solid var(--line)}
-.job:first-of-type{border-top:0; padding-top:0; margin-top:0}
-.job-head{display:flex; flex-wrap:wrap; gap:6px 16px; align-items:baseline; justify-content:space-between}
-.job h3{font-size:1.22rem; letter-spacing:-0.02em}
-.job .org{font-size:.95rem; color:var(--accent); font-weight:600; margin-top:3px}
-.when{font-size:.82rem; color:var(--ink-3); font-variant-numeric:tabular-nums; white-space:nowrap}
-.job ul{margin:12px 0 0; padding:0; list-style:none}
-.job li{position:relative; padding-left:18px; margin-bottom:8px; color:var(--ink-2); font-size:.94rem}
-.job li::before{content:""; position:absolute; left:0; top:.62em; width:6px; height:1px; background:var(--ink-3)}
-.job li strong{color:var(--ink); font-weight:600}
-
+/* ---------- rail ---------- */
 .rail{font-size:.9rem}
-.card{background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:20px; margin-bottom:20px}
-.card h2{font-size:.7rem; font-family:"Inter Tight",sans-serif; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-3); margin-bottom:12px}
-.tags{display:flex; flex-wrap:wrap; gap:6px}
-.tag{font-size:.78rem; padding:4px 10px; border:1px solid var(--line); border-radius:100px; color:var(--ink-2)}
-.tag.key{border-color:var(--accent); color:var(--accent)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px;margin-bottom:18px}
+.card h2{font-size:.7rem;font-family:"Inter Tight",sans-serif;font-weight:600;letter-spacing:.17em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:13px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:.775rem;padding:5px 11px;border:1px solid var(--line);border-radius:100px;color:var(--ink-2);
+  cursor:default;transition:all .16s}
+.tag:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+.tag.key{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
 .rail ul{margin:0;padding:0;list-style:none}
-.rail li{margin-bottom:10px; color:var(--ink-2); line-height:1.45}
+.rail li{margin-bottom:11px;color:var(--ink-2);line-height:1.45}
 .rail li:last-child{margin-bottom:0}
-.rail b{color:var(--ink); font-weight:600; display:block; font-size:.9rem}
-.rail small{color:var(--ink-3); font-size:.8rem}
+.rail b{color:var(--ink);font-weight:600;display:block;font-size:.9rem}
+.rail small{color:var(--ink-3);font-size:.8rem}
+.rail a{display:inline-flex;align-items:center;gap:7px}
+.rail a::after{content:"↗";font-size:.78em;opacity:.55;transition:transform .18s}
+.rail a:hover::after{transform:translate(2px,-2px)}
 
-footer{margin-top:20px; padding-top:22px; border-top:1px solid var(--line); font-size:.8rem; color:var(--ink-3); display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between}
+footer{margin-top:14px;padding:24px 0 60px;border-top:1px solid var(--line);font-size:.8rem;color:var(--ink-3);
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(14px)}
+.js .rv.in{opacity:1;transform:none;transition:opacity .6s cubic-bezier(.2,.7,.3,1),transform .6s cubic-bezier(.2,.7,.3,1)}
 
 @media print{
-  :root{--bg:#fff;--surface:#fff;--ink:#000;--ink-2:#333;--ink-3:#666;--line:#ccc;--accent:#2340D8;--accent-soft:#eef1fd}
-  body{font-size:10.5pt}
-  .wrap{padding:0; max-width:none}
-  .cols{grid-template-columns:1fr 250px; gap:28px}
-  .card,.metrics,.job{break-inside:avoid}
-  .avail{display:none}
+  :root{--bg:#fff;--surface:#fff;--ink:#000;--ink-2:#2b2b2b;--ink-3:#585858;--line:#ccc;--accent:#1F3BC4;--accent-soft:#eef1fd}
+  #nav,.iconbtn,.hint,.dot::after{display:none!important}
+  body{font-size:10.4pt}
+  .wrap{padding:0;max-width:none}
+  .cols{grid-template-columns:1fr 240px;gap:26px}
+  .rail{position:static}
+  .card,.metrics,details.job{break-inside:avoid}
+  details.job .jbody{display:block!important}
+  .chev{display:none}
+  .rv,.js .rv{opacity:1!important;transform:none!important}
+  a{color:#000}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .rv,.js .rv{opacity:1;transform:none}
+}
 </style>
 </head>
 <body>
+
+<nav id="nav">
+  <div class="navin">
+    <span class="navname">Johannes Roux</span>
+    <div class="navlinks">
+      <a href="#profile">Profile</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button class="iconbtn" id="theme" aria-label="Toggle colour theme" title="Toggle theme">
+      <svg viewBox="0 0 24 24" id="ticon"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2M12 19.4v2M2.6 12h2M19.4 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg>
+    </button>
+    <button class="iconbtn" id="printb" aria-label="Print or save as PDF" title="Print / save as PDF">
+      <svg viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H4v-6h16v6h-2"/><rect x="7" y="14" width="10" height="7" rx="1"/></svg>
+    </button>
+  </div>
+</nav>
+
 <div class="wrap">
 
   <header class="masthead">
@@ -107,7 +202,7 @@ footer{margin-top:20px; padding-top:22px; border-top:1px solid var(--line); font
       <div class="avail"><span class="dot"></span> Open to full-time, contract, consulting &amp; freelance</div>
     </div>
     <div class="contact">
-      <a href="mailto:haasrx@gmail.com">haasrx@gmail.com</a><br>
+      <button class="copybtn" id="mail" title="Click to copy">haasrx@gmail.com</button><br>
       <a href="tel:+27676484857">+27 67 648 4857</a><br>
       Cape Town &middot; Remote worldwide
     </div>
@@ -116,32 +211,31 @@ footer{margin-top:20px; padding-top:22px; border-top:1px solid var(--line); font
   <div class="cols">
     <main>
 
-      <section>
+      <section id="profile" class="rv">
         <div class="eyebrow">Profile</div>
         <p class="lede">I came to performance creative from <strong>fifteen years of craft</strong>. The research, the brief, the copy and the art direction come from one person, which means the idea that gets tested is the idea that was intended.</p>
-        <p class="lede" style="margin-top:18px">Most of what I find comes from <strong>the losing half of the data</strong>. Winners tell you what to repeat. Losers tell you why. More than once the gap between a brief's best ad and its worst has turned out to be layout or budget allocation rather than the idea, and that is a fix you can make the same day rather than a month of new production.</p>
-        <p class="lede" style="margin-top:18px">Previously creative lead on work for <strong>Google, Ubisoft, John Lewis, BT UK, Santander, Made.com, Currys and JD Sports</strong>. Today, <strong>American apparel brands</strong> selling to a skeptical, values-driven audience.</p>
+        <p class="lede">Most of what I find comes from <strong>the losing half of the data</strong>. Winners tell you what to repeat. Losers tell you why. More than once the gap between a brief's best ad and its worst has turned out to be layout or budget allocation rather than the idea, and that is a fix you can make the same day rather than a month of new production.</p>
+        <p class="lede">Previously creative lead on work for <strong>Google, Ubisoft, John Lewis, BT UK, Santander, Made.com, Currys and JD Sports</strong>. Today, <strong>American apparel brands</strong> selling to a skeptical, values-driven audience.</p>
 
         <div class="metrics">
-          <div class="metric"><b>7</b><span>DTC brands under creative strategy</span></div>
-          <div class="metric"><b>$1.1M</b><span>annual Meta spend directed</span></div>
-          <div class="metric"><b>15+ yrs</b><span>brand &amp; creative leadership</span></div>
-          <div class="metric"><b>Agency&#8209;wide</b><span>creative process designed &amp; adopted</span></div>
+          <div class="metric"><b data-to="7">7</b><span>DTC brands under creative strategy</span></div>
+          <div class="metric"><b data-to="1.1" data-pre="$" data-post="M" data-dec="1">$1.1M</b><span>annual Meta spend directed</span></div>
+          <div class="metric"><b data-to="15" data-post="+ yrs">15+ yrs</b><span>brand &amp; creative leadership</span></div>
+          <div class="metric"><b class="sm">Agency-wide</b><span>creative process designed &amp; adopted</span></div>
         </div>
       </section>
 
-      <section>
+      <section id="experience" class="rv">
         <div class="eyebrow">Experience</div>
+        <p class="hint">Click any role to expand</p>
 
-        <article class="job">
-          <div class="job-head">
-            <div>
-              <h3>Creative Strategist</h3>
-              <div class="org">Performance creative agency (US) &middot; Remote</div>
-            </div>
-            <div class="when">2024 &ndash; Present</div>
-          </div>
-          <ul>
+        <details class="job" open>
+          <summary>
+            <span class="jt">Creative Strategist</span>
+            <span class="jw">2024 &ndash; Present <svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span>
+            <span class="jo">Performance creative agency (US) &middot; Remote</span>
+          </summary>
+          <div class="jbody"><ul>
             <li>Own creative strategy for a <strong>seven-brand DTC apparel portfolio</strong>, directing roughly <strong>$1.1M a year</strong> in Meta ad spend alongside dedicated media buyers.</li>
             <li>Every account in the book runs profitably and the portfolio return has improved year on year. Full performance figures shared on request.</li>
             <li>Built the brief system the studio runs on: hypothesis-led briefs with locked landing pages, one isolated test variable per ad set and per-owner execution notes, feeding designers, video editors and buyers.</li>
@@ -150,118 +244,93 @@ footer{margin-top:20px; padding-top:22px; border-top:1px solid var(--line); font
             <li>Designed the agency's <strong>monthly creative process</strong> end to end, from planning and briefing through production, launch, results and learnings. Approved by company ownership and piloted across three brands.</li>
             <li>Run weekly performance reporting across the portfolio: creative diagnostics, format and copy analysis, competitor research and client-facing strategy reports.</li>
             <li>Work directly with founders to source brand voice at origin, translating how owners actually speak into copy that survives contact with their audience.</li>
-          </ul>
-        </article>
+          </ul></div>
+        </details>
 
-        <article class="job">
-          <div class="job-head">
-            <div>
-              <h3>Creative Leadership &amp; Visual Strategy</h3>
-              <div class="org">Upskill Digital</div>
-            </div>
-            <div class="when">2022 &ndash; 2023</div>
-          </div>
-          <ul>
+        <details class="job">
+          <summary>
+            <span class="jt">Creative Leadership &amp; Visual Strategy</span>
+            <span class="jw">2022 &ndash; 2023 <svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span>
+            <span class="jo">Upskill Digital</span>
+          </summary>
+          <div class="jbody"><ul>
             <li>Led creative direction across social, campaign and action-oriented product work, aligned to the organisation's mission.</li>
             <li>Partnered with the Director of Brand to evolve global visual identity, voice and tone, lifting brand recognition and resonance.</li>
             <li>Directed a distributed network of creative professionals on global initiatives.</li>
             <li>Established a culture of measurement and refinement, introducing objective-defined creative testing.</li>
-          </ul>
-        </article>
+          </ul></div>
+        </details>
 
-        <article class="job">
-          <div class="job-head">
-            <div>
-              <h3>EMEA Creative Lead</h3>
-              <div class="org">Kargo (StitcherAds)</div>
-            </div>
-            <div class="when">2021 &ndash; 2022</div>
-          </div>
-          <ul>
+        <details class="job">
+          <summary>
+            <span class="jt">EMEA Creative Lead</span>
+            <span class="jw">2021 &ndash; 2022 <svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span>
+            <span class="jo">Kargo (StitcherAds)</span>
+          </summary>
+          <div class="jbody"><ul>
             <li>Led EMEA creative, driving visual and creative development for brands including <strong>Made.com, Ubisoft and John Lewis</strong>.</li>
             <li>Developed ad campaigns that delivered a <strong>30% increase in revenue</strong>.</li>
             <li>Defined creative direction for campaigns with the Communications department, keeping output aligned to brand goals.</li>
             <li>Managed a design team to a <strong>90% on-time completion rate</strong> with a culture of constructive critique.</li>
-          </ul>
-        </article>
+          </ul></div>
+        </details>
 
-        <article class="job">
-          <div class="job-head">
-            <div>
-              <h3>Visual Design &amp; Front-End Development Lead</h3>
-              <div class="org">Dexgreen</div>
-            </div>
-            <div class="when">2017 &ndash; 2021</div>
-          </div>
-          <ul>
+        <details class="job">
+          <summary>
+            <span class="jt">Visual Design &amp; Front-End Development Lead</span>
+            <span class="jw">2017 &ndash; 2021 <svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span>
+            <span class="jo">Dexgreen</span>
+          </summary>
+          <div class="jbody"><ul>
             <li>Oversaw a broad portfolio spanning print, web, video, 3D and physical displays.</li>
             <li>Directed front-end development of customer-facing eLearning applications, optimising engagement and retention.</li>
             <li>Translated designs into responsive interfaces in HTML, CSS and JavaScript.</li>
             <li>Authored technical documentation that measurably reduced support enquiries.</li>
-          </ul>
-        </article>
+          </ul></div>
+        </details>
 
-        <article class="job">
-          <div class="job-head">
-            <div>
-              <h3>Creative Director &amp; Brand Strategist</h3>
-              <div class="org">Independent &middot; Freelance</div>
-            </div>
-            <div class="when">2013 &ndash; Present</div>
-          </div>
-          <ul>
+        <details class="job">
+          <summary>
+            <span class="jt">Creative Director &amp; Brand Strategist</span>
+            <span class="jw">2013 &ndash; Present <svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span>
+            <span class="jo">Independent &middot; Freelance</span>
+          </summary>
+          <div class="jbody"><ul>
             <li>Led remote creative teams to build and evolve visual brands, driving both performance and team development.</li>
             <li>Established consistent visual identity and tone across cross-functional projects.</li>
             <li>Managed budgets, set creative direction and recruited to build a working brand studio.</li>
             <li>Currently building <strong>Tabor Quest</strong>, an independent apparel brand and community platform on a fully custom stack.</li>
-          </ul>
-        </article>
+          </ul></div>
+        </details>
       </section>
     </main>
 
-    <aside class="rail">
-      <div class="card">
+    <aside class="rail" id="skills">
+      <div class="card rv">
         <h2>Core Strengths</h2>
         <div class="tags">
-          <span class="tag key">Creative Strategy</span>
-          <span class="tag key">Performance Creative</span>
-          <span class="tag key">Brand Strategy</span>
-          <span class="tag key">Creative Direction</span>
-          <span class="tag">Art Direction</span>
-          <span class="tag">Copy &amp; Messaging</span>
-          <span class="tag">Meta Ads</span>
-          <span class="tag">Ecommerce / DTC</span>
-          <span class="tag">Creative Testing</span>
-          <span class="tag">Competitor Research</span>
-          <span class="tag">Client Management</span>
-          <span class="tag">Team Management</span>
+          <span class="tag key">Creative Strategy</span><span class="tag key">Performance Creative</span>
+          <span class="tag key">Brand Strategy</span><span class="tag key">Creative Direction</span>
+          <span class="tag">Art Direction</span><span class="tag">Copy &amp; Messaging</span>
+          <span class="tag">Meta Ads</span><span class="tag">Ecommerce / DTC</span>
+          <span class="tag">Creative Testing</span><span class="tag">Competitor Research</span>
+          <span class="tag">Client Management</span><span class="tag">Team Management</span>
         </div>
       </div>
-
-      <div class="card">
+      <div class="card rv">
         <h2>Craft &amp; Tools</h2>
         <div class="tags">
-          <span class="tag">Adobe Creative Suite</span>
-          <span class="tag">Figma</span>
-          <span class="tag">Blender</span>
-          <span class="tag">Motion Design</span>
-          <span class="tag">AI Tools &amp; Claude</span>
-          <span class="tag">HTML / CSS / JS</span>
-          <span class="tag">React</span>
-          <span class="tag">Vercel / AWS</span>
-          <span class="tag">UI &amp; UX</span>
-          <span class="tag">Fusion 360</span>
+          <span class="tag">Adobe Creative Suite</span><span class="tag">Figma</span><span class="tag">Blender</span>
+          <span class="tag">Motion Design</span><span class="tag">AI Tools &amp; Claude</span>
+          <span class="tag">HTML / CSS / JS</span><span class="tag">React</span><span class="tag">Vercel / AWS</span>
+          <span class="tag">UI &amp; UX</span><span class="tag">Fusion 360</span>
         </div>
       </div>
-
-      <div class="card">
+      <div class="card rv">
         <h2>Education</h2>
-        <ul>
-          <li><b>BA, Graphic Design</b><small>Inscape Education Group, Cape Town &middot; 2014&ndash;2016</small></li>
-        </ul>
+        <ul><li><b>BA, Graphic Design</b><small>Inscape Education Group, Cape Town &middot; 2014&ndash;2016</small></li></ul>
       </div>
-
-      <div class="card">
+      <div class="card rv">
         <h2>Certifications</h2>
         <ul>
           <li><b>Responsive Web Development</b><small>freeCodeCamp &middot; 2023</small></li>
@@ -269,12 +338,10 @@ footer{margin-top:20px; padding-top:22px; border-top:1px solid var(--line); font
           <li><b>Azure Fundamentals AZ-900</b><small>Microsoft</small></li>
         </ul>
       </div>
-
-      <div class="card">
+      <div class="card rv">
         <h2>Links</h2>
         <ul>
           <li><a href="https://www.linkedin.com/in/hannes-roux-baa67191/">LinkedIn</a></li>
-          <li><a href="https://johannes-roux-portfolio.my.canva.site/">Full Portfolio</a></li>
           <li><a href="https://www.behance.net/HANNESROUX">Behance</a></li>
           <li><a href="mailto:haasrx@gmail.com">haasrx@gmail.com</a></li>
         </ul>
@@ -282,10 +349,89 @@ footer{margin-top:20px; padding-top:22px; border-top:1px solid var(--line); font
     </aside>
   </div>
 
-  <footer>
+  <footer id="contact">
     <span>Johannes N Roux &middot; Cape Town, South Africa &middot; Available remote worldwide</span>
     <span>Updated August 2026</span>
   </footer>
 </div>
+
+<script>
+(function(){
+  var root=document.documentElement, rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+  /* theme */
+  var saved=null; try{saved=localStorage.getItem('t')}catch(e){}
+  if(saved) root.setAttribute('data-theme',saved);
+  document.getElementById('theme').addEventListener('click',function(){
+    var cur=root.getAttribute('data-theme');
+    if(!cur) cur=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';
+    var next=cur==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('t',next)}catch(e){}
+  });
+
+  /* print */
+  document.getElementById('printb').addEventListener('click',function(){window.print()});
+  window.addEventListener('beforeprint',function(){
+    document.querySelectorAll('details.job').forEach(function(d){d.dataset.was=d.open?'1':'';d.open=true});
+  });
+  window.addEventListener('afterprint',function(){
+    document.querySelectorAll('details.job').forEach(function(d){d.open=d.dataset.was==='1'});
+  });
+
+  /* copy email */
+  var mail=document.getElementById('mail');
+  mail.addEventListener('click',function(){
+    var t='haasrx@gmail.com';
+    var done=function(){mail.textContent='Copied';mail.classList.add('done');
+      setTimeout(function(){mail.textContent=t;mail.classList.remove('done')},1400)};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,done)}
+    else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();
+      try{document.execCommand('copy')}catch(e){}i.remove();done()}
+  });
+
+  /* nav stuck state + scroll spy */
+  var nav=document.getElementById('nav'), links=[].slice.call(document.querySelectorAll('.navlinks a'));
+  var secs=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))});
+  function onScroll(){
+    nav.classList.toggle('stuck', window.scrollY>90);
+    var best=0, y=window.scrollY+120;
+    secs.forEach(function(s,i){ if(s && s.offsetTop<=y) best=i; });
+    links.forEach(function(a,i){a.classList.toggle('on',i===best)});
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+  /* reveal */
+  var rvs=[].slice.call(document.querySelectorAll('.rv'));
+  if(rm||!('IntersectionObserver' in window)){rvs.forEach(function(e){e.classList.add('in')})}
+  else{
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})
+    },{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    rvs.forEach(function(e){io.observe(e)});
+    setTimeout(function(){rvs.forEach(function(e){e.classList.add('in')})},1200);
+  }
+
+  /* metric count up */
+  var ms=[].slice.call(document.querySelectorAll('.metric b[data-to]'));
+  function run(el){
+    var to=parseFloat(el.dataset.to), dec=parseInt(el.dataset.dec||'0',10),
+        pre=el.dataset.pre||'', post=el.dataset.post||'', t0=null, dur=1000;
+    if(rm){el.textContent=pre+to.toFixed(dec)+post;return}
+    function step(t){ if(!t0)t0=t; var p=Math.min((t-t0)/dur,1);
+      var e=1-Math.pow(1-p,3);
+      el.textContent=pre+(to*e).toFixed(dec)+post;
+      if(p<1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if('IntersectionObserver' in window){
+    var mo=new IntersectionObserver(function(es){
+      es.forEach(function(e){if(e.isIntersecting){run(e.target);mo.unobserve(e.target)}})
+    },{threshold:.5});
+    ms.forEach(function(e){mo.observe(e)});
+  }
+})();
+</script>
 </body>
 </html>
