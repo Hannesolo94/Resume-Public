@@ -52,12 +52,22 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .navname{font-family:"Bricolage Grotesque",serif;font-weight:800;font-size:.98rem;letter-spacing:-.02em;
   margin-right:auto;opacity:0;transform:translateY(4px);transition:opacity .3s,transform .3s}
 #nav.stuck .navname{opacity:1;transform:none}
-.navlinks{display:none;gap:2px}
-@media(min-width:780px){.navlinks{display:flex}}
+.navlinks{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;
+  -webkit-overflow-scrolling:touch;flex:1;min-width:0}
+.navlinks::-webkit-scrollbar{display:none}
+.navlinks a{flex:none}
 .navlinks a{font-size:.83rem;font-weight:500;color:var(--ink-3);padding:6px 11px;border-radius:100px;
   transition:color .18s,background .18s}
 .navlinks a:hover{color:var(--ink);background:var(--accent-soft)}
 .navlinks a.on{color:var(--accent);background:var(--accent-soft)}
+/* on phones the name lives in the masthead just below, so drop it from the bar
+   and give the whole width to the links */
+@media(max-width:779px){
+  .navname{display:none}
+  .navin{gap:6px}
+  .navlinks{margin-right:4px}
+  .navlinks a{font-size:.8rem;padding:6px 9px}
+}
 .iconbtn{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;cursor:pointer;
   background:transparent;border:1px solid var(--line);color:var(--ink-2);transition:all .18s}
 .iconbtn:hover{color:var(--ink);border-color:var(--line-2);background:var(--surface)}
